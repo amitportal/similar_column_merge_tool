@@ -1,0 +1,17 @@
+.venv*/
+.history/
+__pycache__/
+*.pdf
+*.md
+!README.md
+!USAGE_INSTRUCTIONS.md
+.ipynb_checkpoints/
+.vscode/
+**/test_*.*
+**/*test.py
+**/schema*.json
+**/*schema.json
+!schema_output*.json
+*.log
+*.zip
+main_*.py

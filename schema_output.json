@@ -1,0 +1,680 @@
+{
+  "unified_columns": [
+    {
+      "unified_name": "Account_Code",
+      "original_columns": [
+        "Account_Code",
+        "Cost_Center"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6862311363220215
+    },
+    {
+      "unified_name": "Account_Lead",
+      "original_columns": [
+        "Account_Lead",
+        "Engagement_Lead"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.8449907302856445
+    },
+    {
+      "unified_name": "Actual_Spend",
+      "original_columns": [
+        "Actual_Spend",
+        "Expense_Total"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6763772964477539
+    },
+    {
+      "unified_name": "Authorized_Budget",
+      "original_columns": [
+        "Authorized_Budget",
+        "Approved_Budget"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.8283272981643677
+    },
+    {
+      "unified_name": "Budget_Allocated",
+      "original_columns": [
+        "Budget_Allocated",
+        "Planned_Budget"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.8154191374778748
+    },
+    {
+      "unified_name": "Business_Department",
+      "original_columns": [
+        "Business_Department",
+        "Department_Name"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.5267531871795654
+    },
+    {
+      "unified_name": "Business_Segment",
+      "original_columns": [
+        "Business_Segment",
+        "Division"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.2791650891304016
+    },
+    {
+      "unified_name": "Business_Unit",
+      "original_columns": [
+        "Business_Unit",
+        "Org_Code"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.589553952217102
+    },
+    {
+      "unified_name": "Client_Satisfaction",
+      "original_columns": [
+        "Client_Satisfaction",
+        "Customer_Satisfaction"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.7918202877044678
+    },
+    {
+      "unified_name": "Client_Type",
+      "original_columns": [
+        "Client_Type",
+        "Client_Industry"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.4698108732700348
+    },
+    {
+      "unified_name": "Contract_ID",
+      "original_columns": [
+        "Contract_ID",
+        "Contract_Number"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6443428993225098
+    },
+    {
+      "unified_name": "Customer_Code",
+      "original_columns": [
+        "Customer_Code",
+        "Cost_Center"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.644776463508606
+    },
+    {
+      "unified_name": "Customer_Code",
+      "original_columns": [
+        "Customer_Code",
+        "Client_Code"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6243858337402344
+    },
+    {
+      "unified_name": "Deal_Number",
+      "original_columns": [
+        "Deal_Number",
+        "Contract_Number"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.633481502532959
+    },
+    {
+      "unified_name": "Deal_Number",
+      "original_columns": [
+        "Deal_Number",
+        "Agreement_ID"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.5890552997589111
+    },
+    {
+      "unified_name": "Delivery_Type",
+      "original_columns": [
+        "Delivery_Type",
+        "Service_Line"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6878936290740967
+    },
+    {
+      "unified_name": "Delivery_Type",
+      "original_columns": [
+        "Delivery_Type",
+        "Service_Line"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6878936290740967
+    },
+    {
+      "unified_name": "Division_Office",
+      "original_columns": [
+        "Division_Office",
+        "Federal_Office"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.1687791645526886
+    },
+    {
+      "unified_name": "Engagement_ID",
+      "original_columns": [
+        "Engagement_ID",
+        "Engagement_Name"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.640051007270813
+    },
+    {
+      "unified_name": "Labor_Hours",
+      "original_columns": [
+        "Labor_Hours",
+        "Hours_Worked"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6013786196708679
+    },
+    {
+      "unified_name": "Market_Segment",
+      "original_columns": [
+        "Market_Segment",
+        "Client_Industry"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.4892324209213257
+    },
+    {
+      "unified_name": "Market_Segment",
+      "original_columns": [
+        "Market_Segment",
+        "Government_Agency"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.40110301971435547
+    },
+    {
+      "unified_name": "Performance_Metric",
+      "original_columns": [
+        "Performance_Metric",
+        "KPI_Name"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.5439435243606567
+    },
+    {
+      "unified_name": "Primary_Contact",
+      "original_columns": [
+        "Primary_Contact",
+        "Client_Contact"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.8477965593338013
+    },
+    {
+      "unified_name": "Project_Description",
+      "original_columns": [
+        "Project_Description",
+        "Initiative_Title"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.5181907415390015
+    },
+    {
+      "unified_name": "Project_Director",
+      "original_columns": [
+        "Project_Director",
+        "Project_Manager"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.8934246897697449
+    },
+    {
+      "unified_name": "Project_End",
+      "original_columns": [
+        "Project_End",
+        "End_Date"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.7736737728118896
+    },
+    {
+      "unified_name": "Project_Name",
+      "original_columns": [
+        "Project_Name",
+        "Engagement_Name"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6875127553939819
+    },
+    {
+      "unified_name": "Project_Start",
+      "original_columns": [
+        "Project_Start",
+        "Start_Date"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.7518561482429504
+    },
+    {
+      "unified_name": "Project_Start",
+      "original_columns": [
+        "Project_Start",
+        "Project_ID"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.5139837265014648
+    },
+    {
+      "unified_name": "Project_Title",
+      "original_columns": [
+        "Project_Title",
+        "Engagement_Title"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.8059731721878052
+    },
+    {
+      "unified_name": "Role_Title",
+      "original_columns": [
+        "Role_Title",
+        "Resource_Role"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.5093536972999573
+    },
+    {
+      "unified_name": "Score_Value",
+      "original_columns": [
+        "Score_Value",
+        "Metric_Value"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.7411869764328003
+    },
+    {
+      "unified_name": "Score_Value",
+      "original_columns": [
+        "Score_Value",
+        "Metric_Value"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.7411869764328003
+    },
+    {
+      "unified_name": "Sector_Type",
+      "original_columns": [
+        "Sector_Type",
+        "Industry_Sector"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.4859936237335205
+    },
+    {
+      "unified_name": "Service_Model",
+      "original_columns": [
+        "Service_Model",
+        "Offering_Type"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.5452280044555664
+    },
+    {
+      "unified_name": "Solution_Area",
+      "original_columns": [
+        "Solution_Area",
+        "Practice_Area"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.6238628625869751
+    },
+    {
+      "unified_name": "Strategic_Initiative",
+      "original_columns": [
+        "Strategic_Initiative",
+        "Program_Name"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.7529151439666748
+    },
+    {
+      "unified_name": "Team_Member",
+      "original_columns": [
+        "Team_Member",
+        "Resource_Name"
+      ],
+      "source_files": [
+        "file1",
+        "file2"
+      ],
+      "confidence_score": 0.4796583652496338
+    }
+  ],
+  "column_mappings": {
+    "Project_Director": {
+      "mapped_to": "Project_Manager",
+      "source_file": "file2",
+      "confidence_score": 0.8934246897697449
+    },
+    "Project_Manager": {
+      "mapped_to": "Project_Director",
+      "source_file": "file1",
+      "confidence_score": 0.8934246897697449
+    },
+    "Primary_Contact": {
+      "mapped_to": "Client_Contact",
+      "source_file": "file2",
+      "confidence_score": 0.8477965593338013
+    },
+    "Client_Contact": {
+      "mapped_to": "Primary_Contact",
+      "source_file": "file1",
+      "confidence_score": 0.8477965593338013
+    },
+    "Account_Lead": {
+      "mapped_to": "Engagement_Lead",
+      "source_file": "file2",
+      "confidence_score": 0.8449907302856445
+    },
+    "Engagement_Lead": {
+      "mapped_to": "Account_Lead",
+      "source_file": "file1",
+      "confidence_score": 0.8449907302856445
+    },
+    "Authorized_Budget": {
+      "mapped_to": "Approved_Budget",
+      "source_file": "file2",
+      "confidence_score": 0.8283272981643677
+    },
+    "Approved_Budget": {
+      "mapped_to": "Authorized_Budget",
+      "source_file": "file1",
+      "confidence_score": 0.8283272981643677
+    },
+    "Budget_Allocated": {
+      "mapped_to": "Planned_Budget",
+      "source_file": "file2",
+      "confidence_score": 0.8154191374778748
+    },
+    "Planned_Budget": {
+      "mapped_to": "Budget_Allocated",
+      "source_file": "file1",
+      "confidence_score": 0.8154191374778748
+    },
+    "Project_Title": {
+      "mapped_to": "Engagement_Title",
+      "source_file": "file2",
+      "confidence_score": 0.8059731721878052
+    },
+    "Engagement_Title": {
+      "mapped_to": "Project_Title",
+      "source_file": "file1",
+      "confidence_score": 0.8059731721878052
+    },
+    "Client_Satisfaction": {
+      "mapped_to": "Customer_Satisfaction",
+      "source_file": "file2",
+      "confidence_score": 0.7918202877044678
+    },
+    "Customer_Satisfaction": {
+      "mapped_to": "Client_Satisfaction",
+      "source_file": "file1",
+      "confidence_score": 0.7918202877044678
+    },
+    "Project_End": {
+      "mapped_to": "End_Date",
+      "source_file": "file2",
+      "confidence_score": 0.7736737728118896
+    },
+    "End_Date": {
+      "mapped_to": "Project_End",
+      "source_file": "file1",
+      "confidence_score": 0.7736737728118896
+    },
+    "Strategic_Initiative": {
+      "mapped_to": "Program_Name",
+      "source_file": "file2",
+      "confidence_score": 0.7529151439666748
+    },
+    "Program_Name": {
+      "mapped_to": "Strategic_Initiative",
+      "source_file": "file1",
+      "confidence_score": 0.7529151439666748
+    },
+    "Project_Start": {
+      "mapped_to": "Project_ID",
+      "source_file": "file2",
+      "confidence_score": 0.5139837265014648
+    },
+    "Start_Date": {
+      "mapped_to": "Project_Start",
+      "source_file": "file1",
+      "confidence_score": 0.7518561482429504
+    },
+    "Score_Value": {
+      "mapped_to": "Metric_Value",
+      "source_file": "file2",
+      "confidence_score": 0.7411869764328003
+    },
+    "Metric_Value": {
+      "mapped_to": "Score_Value",
+      "source_file": "file1",
+      "confidence_score": 0.7411869764328003
+    },
+    "Delivery_Type": {
+      "mapped_to": "Service_Line",
+      "source_file": "file2",
+      "confidence_score": 0.6878936290740967
+    },
+    "Service_Line": {
+      "mapped_to": "Delivery_Type",
+      "source_file": "file1",
+      "confidence_score": 0.6878936290740967
+    },
+    "Project_Name": {
+      "mapped_to": "Engagement_Name",
+      "source_file": "file2",
+      "confidence_score": 0.6875127553939819
+    },
+    "Engagement_Name": {
+      "mapped_to": "Engagement_ID",
+      "source_file": "file1",
+      "confidence_score": 0.640051007270813
+    },
+    "Account_Code": {
+      "mapped_to": "Cost_Center",
+      "source_file": "file2",
+      "confidence_score": 0.6862311363220215
+    },
+    "Cost_Center": {
+      "mapped_to": "Customer_Code",
+      "source_file": "file1",
+      "confidence_score": 0.644776463508606
+    },
+    "Actual_Spend": {
+      "mapped_to": "Expense_Total",
+      "source_file": "file2",
+      "confidence_score": 0.6763772964477539
+    },
+    "Expense_Total": {
+      "mapped_to": "Actual_Spend",
+      "source_file": "file1",
+      "confidence_score": 0.6763772964477539
+    },
+    "Customer_Code": {
+      "mapped_to": "Client_Code",
+      "source_file": "file2",
+      "confidence_score": 0.6243858337402344
+    },
+    "Contract_ID": {
+      "mapped_to": "Contract_Number",
+      "source_file": "file2",
+      "confidence_score": 0.6443428993225098
+    },
+    "Contract_Number": {
+      "mapped_to": "Deal_Number",
+      "source_file": "file1",
+      "confidence_score": 0.633481502532959
+    },
+    "Engagement_ID": {
+      "mapped_to": "Engagement_Name",
+      "source_file": "file2",
+      "confidence_score": 0.640051007270813
+    },
+    "Deal_Number": {
+      "mapped_to": "Agreement_ID",
+      "source_file": "file2",
+      "confidence_score": 0.5890552997589111
+    },
+    "Client_Code": {
+      "mapped_to": "Customer_Code",
+      "source_file": "file1",
+      "confidence_score": 0.6243858337402344
+    },
+    "Solution_Area": {
+      "mapped_to": "Practice_Area",
+      "source_file": "file2",
+      "confidence_score": 0.6238628625869751
+    },
+    "Practice_Area": {
+      "mapped_to": "Solution_Area",
+      "source_file": "file1",
+      "confidence_score": 0.6238628625869751
+    },
+    "Labor_Hours": {
+      "mapped_to": "Hours_Worked",
+      "source_file": "file2",
+      "confidence_score": 0.6013786196708679
+    },
+    "Hours_Worked": {
+      "mapped_to": "Labor_Hours",
+      "source_file": "file1",
+      "confidence_score": 0.6013786196708679
+    },
+    "Business_Unit": {
+      "mapped_to": "Org_Code",
+      "source_file": "file2",
+      "confidence_score": 0.589553952217102
+    },
+    "Org_Code": {
+      "mapped_to": "Business_Unit",
+      "source_file": 

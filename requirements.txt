@@ -1,0 +1,10 @@
+streamlit
+pandas
+numpy
+scikit-learn
+sentence-transformers
+torch
+transformers
+accelerate
+huggingface_hub
+python-dotenv
