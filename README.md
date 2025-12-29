@@ -2,7 +2,7 @@
 
 ## Overview
 
-This tool uses AI embeddings to detect matching columns between two CSV files and automatically merges them. It's designed to solve the common problem of semantically similar columns with different names (e.g., "oprational_expenses" vs "cost_of_operation").
+This tool uses AI embeddings to detect matching columns between two CSV files and automatically merges them. It's designed to solve the common problem of semantically similar columns with different names (e.g., "operational_expenses" vs "cost_of_operation").
 
 ## Features
 
@@ -23,55 +23,48 @@ This tool uses AI embeddings to detect matching columns between two CSV files an
 
 ## Installation
 
+### For Python Developers
+
 1. Clone or download the repository
 2. Install dependencies:
    ```bash
    pip install -r requirements.txt
    ```
 
+### For End Users (Recommended)
+
+1. Download the standalone executable `CSV_Column_Matcher.exe`
+2. No installation needed - simply run the executable
+3. The application will launch automatically in your browser
+
 ## Usage
 
-### Run the Web Interface
+### Method 1: Run the Web Interface from Source
 
 ```bash
 streamlit run main.py
 ```
 
-### Command Line Usage (example)
+### Method 2: Run the Standalone Executable
 
-```python
-from csv_matcher import CSVIngestor
-from embeddings_matcher import EmbeddingsMatcher
-from csv_merger import CSVMerger
+1. Download the `CSV_Column_Matcher.exe` file
+2. Double-click to run (first run may take longer as AI models load)
+3. The application will automatically open in your default browser at `http://localhost:8501`
 
-# Load CSV files
-ingestor = CSVIngestor()
-df1 = ingestor.load_csv("file1.csv", is_file1=True)
-df2 = ingestor.load_csv("file2.csv", is_file1=False)
+> Note: On first execution, Windows may show a security warning - this is normal for unsigned executables.
 
-# Get column information with samples
-file1_info = ingestor.get_column_info(is_file1=True)
-file2_info = ingestor.get_column_info(is_file1=False)
+### Method 3: Install via Installer (if available)
 
-# Perform matching
-matcher = EmbeddingsMatcher()
-matches = matcher.match_columns(file1_info, file2_info, threshold=0.5)
-
-# Merge files and create schema
-merger = CSVMerger()
-merged_df = merger.merge_csv_files(df1, df2, matches)
-schema = merger.create_schema(df1.columns.tolist(), df2.columns.tolist(), matches)
-
-# Export results
-csv_path, schema_path = merger.export_results(merged_df, schema, "merged.csv", "schema.json")
-```
+1. Run the installer `CSV_Column_Matcher_Installer.exe`
+2. Follow the installation wizard
+3. Launch the application from the Start Menu
 
 ## How It Works
 
 1. **Upload**: Upload two CSV files with potentially different column names
 2. **Analysis**: The tool analyzes column names and sample values using AI embeddings
 3. **Matching**: Identifies semantically similar columns across the two files
-4. **Merging**: Creates a unified dataset based on the similiarity-mapped columns
+4. **Merging**: Creates a unified dataset based on the similarity-mapped columns
 5. **Export**: Generates both merged CSV and schema JSON files
 
 ## Example
@@ -88,17 +81,20 @@ ai_csv_column_matching_tool/
 ├── main.py                 # Streamlit web interface
 ├── csv_matcher.py          # CSV ingestion and parsing
 ├── embeddings_matcher.py   # Sentence Transformers matching logic
-├── run_app.py                # Application launcher script
-├── government_projects.csv          # Sample test file 1
-├── commercial_engagements.csv       # Sample test file 2
-├── merged.csv                # Sample merged output
-├── schema.json               # Sample schema output
-├── project_progress.md       # Project progress tracking
 ├── csv_merger.py           # Merge and export functionality
+├── run_app.py              # Application launcher script
+├── streamlit_wrapper.py    # Wrapper for creating executable
+├── csv_matcher_app.spec    # PyInstaller spec file
+├── csv_matcher_installer.iss # Inno Setup installer script
+├── USAGE_EXE.md            # Executable usage instructions
+├── government_projects.csv # Sample test file 1
+├── commercial_engagements.csv # Sample test file 2
+├── merged.csv              # Sample merged output
+├── schema.json             # Sample schema output
 ├── generate_test_data.py   # Generate synthetic test files
 ├── requirements.txt        # Python dependencies
-├── README.md              # This file
-└── UpWork_Final_Proposal_with_First_Prototype.md  # Final proposal documentation
+├── README.md               # This file
+└── project_progress.md     # Project progress tracking
 ```
 
 ## Configuration
@@ -126,9 +122,22 @@ The original requirements called for a simple tool to match CSV columns using AI
 - **Enhanced AI matching**: Not only basic embeddings, adjustable threshold, but also manual verification
 - **Human in the Loop**: [Optional] based on best possible suggestions, with manual override capabilities
 - **Superior UI experience**: Sorted recommendations, sample previews, and real-time similarity scoring
-- **Performance optimization**: Caching system that prevents redundant calculations  
+- **Performance optimization**: Caching system that prevents redundant calculations
 - **Intuitive workflow**: Best matches highlighted with sample values for better decision-making
 - **Robust architecture**: Modular design that's easy to extend and maintain
+
+## Creating the Executable
+
+To create the executable version of the application:
+
+1. Install PyInstaller: `pip install pyinstaller`
+2. Run: `pyinstaller csv_matcher_app.spec`
+3. The executable will be in the `dist` folder
+
+To create an installer:
+
+1. Install Inno Setup
+2. Compile the `csv_matcher_installer.iss` script using Inno Setup Compiler
 
 ## License & attribution
 © 2025 Amit Kumar. MIT License.

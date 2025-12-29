@@ -1,6 +1,10 @@
 .venv*/
 .history/
 __pycache__/
+*.pyc
+*.pyo
+build/
+dist/
 *.pdf
 *.md
 !README.md
